@@ -151,7 +151,7 @@ td.wrap { white-space: normal; min-width: 220px; text-align: left; }
   <section id="dolori">
     <h2>Dolori e fastidi</h2>
     <p class="lead">Il semaforo dell'ultimo controllo per ogni zona. Gli episodi chiusi ("0, risolto") restano nello storico.</p>
-    <details class="more how"><summary>Come si legge</summary><p class="lead">🟢 si corre come da piano, con i controlli concordati; 🟡 si riduce (volume prima dell'intensità) e si ricontrolla; 🔴 stop e, se persiste, visita. La scala 0-10 è quella riferita dall'atleta; "n.r." vuol dire non riferito. Le regole sono in <code>.claude/skills/health-coach/references/pain.md</code>.</p></details>
+    <details class="more how"><summary>Come si legge</summary><p class="lead">🟢 si corre come da piano, con i controlli concordati; 🟡 si riduce (volume prima dell'intensità) e si ricontrolla; 🔴 stop e, se persiste, visita. La scala 0-10 è quella riferita dall'atleta; "n.r." vuol dire non riferito. Le regole sono nel <a href="https://github.com/sasadangelo/pheidippides/blob/main/skills/health-coach/references/pain.md">semaforo del dolore</a> di Pheidippides.</p></details>
     <div class="card">
       <div class="tw"><table id="t-pain"></table></div>
       <details class="more"><summary>Tutti i controlli, con le decisioni</summary><div class="tw"><table id="t-pain-all"></table></div></details>
@@ -593,7 +593,7 @@ function render() {
   table("t-sleep", [{ t: "Notte", l: 1 }, { t: "Totale" }, { t: "Profondo" }, { t: "REM" }, { t: "Punteggio" }],
     DATA.sleep.slice(-14).reverse().map(s => [fmtDay(s.d), hm(s.total), hm(s.deep), hm(s.rem), s.score ?? "–"]));
 
-  setText("foot", `Dati: Garmin Connect (health-log/daily-health.md) e pain log. Generato il ${fmtDay(DATA.generated)} da .claude/scripts/build_health_pages.py.`);
+  setText("foot", `Dati: Garmin Connect (health-log/daily-health.md) e pain log. Generato il ${fmtDay(DATA.generated)} da build_health_pages.py (Pheidippides).`);
 }
 render();
 let rt;
