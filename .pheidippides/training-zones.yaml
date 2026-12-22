@@ -1,4 +1,4 @@
-# Update these values each week before running .claude/scripts/calculate_hr_zones.py.
+# Update these values each week before running pheidippides/scripts/calculate_hr_zones.py.
 method: karvonen
 
 heart_rate:

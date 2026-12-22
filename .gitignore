@@ -1,6 +1,11 @@
+# Pheidippides: platform credentials and private profiles never leave this machine.
+.pheidippides/.env
 .env
+nutrition-log/nutrition-profile.json
+# Local Claude Code settings (permissions, the path of the plugin's clone).
+.claude/settings.local.json
 __pycache__/
 *.pyc
 .venv/
 venv/
-nutrition-log/nutrition-profile.json
+.DS_Store

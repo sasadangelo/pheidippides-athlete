@@ -1,7 +1,7 @@
 # Pain Log
 
 One row per check, so the trend of each episode is readable. Close an episode with a row "0, risolto".
-Traffic light and rules: `.claude/skills/health-coach/references/pain.md`.
+Traffic light and rules: `pheidippides/skills/health-coach/references/pain.md`.
 
 ## Episodes
 

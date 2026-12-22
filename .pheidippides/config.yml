@@ -1,0 +1,44 @@
+# Pheidippides: this athlete's settings, read by the plugin's skills and scripts.
+# The fields are documented in the plugin's templates/config.yml.
+
+athlete:
+  language: it  # the language the coaches speak and the dashboards are written in
+
+site:
+  dir: docs  # the dashboards, published with GitHub Pages
+  url: https://sasadangelo.github.io/pheidippides-athlete/
+  # Links from the dashboards to files of this repository (coaching notes, plans).
+  repo_url: https://github.com/sasadangelo/pheidippides-athlete/blob/main/
+
+# Training periods (macrocycles), oldest first: the last one is the current plan. A closed
+# period is archived under history/ and keeps its threshold frozen, so its easy/quality split
+# never changes when the threshold moves.
+periods:
+  - number: 1
+    plan: history/2026/training-plan-p1.md
+    threshold_sec_per_km: 378  # 6:18/km, Rome 5K (P2 starts from 6:13, the Best Woman 10K)
+    subtitle: "Autunno 2026 · 14 settimane: 10 verso la Roma 5K, 4 verso la Best Woman 10K."
+    races: "Roma 5K · Best Woman 10K"
+    race_dates: "8 novembre · 6 dicembre"
+    pre_week: true  # the free runs of August before the plan (S0)
+  - number: 2
+    plan: training-plan.md
+    subtitle: "Inverno 2026-2027 · 14 settimane: 2 di transizione, 8 verso la CorriFregene 10K, 4 verso l'Acea 5K."
+    races: "CorriFregene 10K · Acea 5K"
+    race_dates: "14 febbraio · sabato 13 marzo"
+
+# The progress page (progressi.html): the current bands every session is judged against.
+progress:
+  rep_bands:  # one Repetition band for 200 and 400, as in Daniels (P2, 2026-12-06)
+    "200": ["5:20", "5:40"]
+    "400": ["5:20", "5:40"]
+    "800": ["5:35", "5:55"]
+  tempo_band: ["6:05", "6:25"]  # continuous Tempo, threshold 6:13 (Best Woman 10K)
+  continuous_tempo_from:  # earlier Tempo sessions were split into reps
+    date: 2026-10-29
+    label: da S9
+
+# The nutrition page (nutrizione.html).
+nutrition:
+  post_run_weigh_ins_until: 2026-11-27  # often weighed after the morning run up to here: drawn hollow
+  diary_trial_from: 2026-12-07  # start of the complete meal diary and of the calorie target

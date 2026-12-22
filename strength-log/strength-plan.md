@@ -1,6 +1,6 @@
 # Piano di forza, mobilità, drills e stretching
 
-Il lavoro complementare alla corsa, scritto e aggiornato dallo strength coach (`.claude/skills/strength-coach/`). Il running coach lo legge quando costruisce le settimane: mobilità e drills prima delle sedute di corsa fanno parte del riscaldamento. Test mensile: [strength-mobility.md](strength-mobility.md). Diario delle sedute: [sessions.md](sessions.md).
+Il lavoro complementare alla corsa, scritto e aggiornato dallo strength coach (`pheidippides/skills/strength-coach/`). Il running coach lo legge quando costruisce le settimane: mobilità e drills prima delle sedute di corsa fanno parte del riscaldamento. Test mensile: [strength-mobility.md](strength-mobility.md). Diario delle sedute: [sessions.md](sessions.md).
 
 Sezione spostata da `training-plan.md` il 2026-12-04. Aggiornato per il P2 ([training-plan.md](../training-plan.md), S15-S28) il 2026-12-06. S17-S19 rivisti il 2026-12-20 (seduta A di S16 saltata, Tempo di S17 spostato a martedì 22).
 
