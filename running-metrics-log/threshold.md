@@ -1,6 +1,6 @@
 # Threshold Log
 
-Passo di soglia: il passo sostenibile alla FC di soglia, oggi 165 bpm (`.claude/training-zones.yaml`, da verificare a ogni gara).
+Passo di soglia: il passo sostenibile alla FC di soglia, oggi 165 bpm (`.pheidippides/training-zones.yaml`, da verificare a ogni gara).
 
 - **Ultima stima da gara** (06/12): **6:13/km**, FC di soglia 167 bpm, VDOT 30.9 — passo medio Garmin di uno sforzo continuo di 30-60 minuti: la misura piu diretta.
 - **Ultima stima da tempo continuo** (22/12): **6:06/km** — misura quasi diretta.

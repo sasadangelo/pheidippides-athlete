@@ -4,7 +4,7 @@
 ## Obiettivi
 
 - **Gara 1**: CorriFregene 10K — **14 febbraio 2027** (domenica, ore 8:45, piatta)
-  - Obiettivo: **il più vicino possibile a 1h**. Il **sotto 1h** (6:00/km, VDOT 32.3) si tenta solo se il **test dei 7'** del martedì di gara lo dice, con il controllo dei cruise di S23 (tabelle sotto). Valgono distanza GPS e tempo dell'orologio
+  - Obiettivo: **sotto 1h** (6:00/km, VDOT 32.3; dichiarato il 23/12), al ritmo del **test dei 7'** del martedì di gara (+5%): se il test dice meno si corre il ritmo del test, senza forzare, e l'ora passa a Tor Vergata. Il test va letto con il controllo dei cruise di S23 (tabelle sotto). Valgono distanza GPS e tempo dell'orologio
 - **Gara 2**: Acea Water Fun Run 5K — **sabato 13 marzo 2027** (non competitiva, weekend della Maratona di Roma)
   - Obiettivo: **sotto 30' con margine** (la Best Woman vale già un 5K in ~29:50; ci si arriva preparati per ~29:15-29:30). Conta il tempo ai 5.00 km del Garmin (nel 2026 il percorso misurava 4.87 km)
 - **La distanza principale resta la 10K**: ci si allena per quella, con **una sola settimana specifica per la 5K** (S27)

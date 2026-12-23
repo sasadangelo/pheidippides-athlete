@@ -8,7 +8,7 @@ Score di capacita aerobica dei Tempo run, continui o a frazioni (cruise interval
 - **Minuti efficaci**: continuo, la durata del blocco; a frazioni, lavoro x lavoro / (lavoro + recupero): i recuperi diluiscono il lavoro (convenzione N=1 del 2/12/2026).
 - **Passo e FC**: medie di ogni blocco senza i suoi primi 2 minuti, in cui la FC sta ancora salendo (dopo il riscaldamento o dopo il recupero): continuo e frazioni si leggono entrambi a regime.
 - **C (controllo del passo)**: quota del lavoro analizzato corsa non piu lenta della fascia Tempo, cioe soglia +12" (passo medio su 30s); in fascia o piu veloce conta tutto (deciso con l'atleta l'8/12/2026). Un Tempo piu lento della fascia non e un Tempo: C crolla e il CS con lui. Piu veloce non si penalizza: oltre la soglia non si regge per 20' e piu, quindi fa da filtro la durata; un Tempo troppo veloce si discute nella review.
-- **Fascia del giorno**: ogni seduta si legge con la soglia in vigore quel giorno (`pace.threshold_history` in `.claude/training-zones.yaml`; oggi 6:05-6:25/km), cosi un CS scritto non cambia quando la soglia si aggiorna.
+- **Fascia del giorno**: ogni seduta si legge con la soglia in vigore quel giorno (`pace.threshold_history` in `.pheidippides/training-zones.yaml`; oggi 6:05-6:25/km), cosi un CS scritto non cambia quando la soglia si aggiorna.
 - **M_drift (deriva)**: decoupling passo:FC tra prima e seconda meta del blocco continuo, o tra la prima e l'ultima frazione; 1.0 se <= 5%, altrimenti 1 - (decoupling - 5)/100.
 - **Da guardare oltre al CS**: la FC del blocco a parita di passo. Se scende nelle settimane, la capacita aerobica sta migliorando.
 

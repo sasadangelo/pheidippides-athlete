@@ -3,21 +3,54 @@
 ## Week Summary
 
 ### Overall Totals
-- **Total Activities**: 1
-- **Total Distance**: 5.01 km
-- **Total Time**: 0:34:08
-- **Total Elevation**: 3 m
-- **Total Calories**: 376 kcal (1/1 activities with data)
-- **Total TSS**: 48 (1/1 activities with a valid NGP/IF)
-- **Average RPE**: 4.0/10 (1/1 activities rated)
-- **Total sRPE**: 137 (RPE x minutes, rated activities only)
+- **Total Activities**: 2
+- **Total Distance**: 9.76 km
+- **Total Time**: 1:09:09
+- **Total Elevation**: 7 m
+- **Total Calories**: 730 kcal (2/2 activities with data)
+- **Total TSS**: 90 (2/2 activities with a valid NGP/IF)
+- **Average RPE**: 3.0/10 (2/2 activities rated)
+- **Total sRPE**: 207 (RPE x minutes, rated activities only)
 
 ### Running Totals
-- **Total Run Time**: 0:34:06
-- **Total Walk Time**: 0:00:08
+- **Total Run Time**: 1:08:52
+- **Total Walk Time**: 0:00:24
 
 ## Activities
 
+### 2026-12-23 10:06:29 - S17 Easy Run 35'
+
+**Type**: Run
+**Distance**: 4.75 km
+**Duration**: 0:35:01
+**Pace**: 7:22/km
+**NGP medio**: 7:20/km
+**IF**: 0.85
+**TSS**: 42
+**RPE**: 2/10
+**sRPE**: 70
+**Sensazione**: Normale (50/100)
+**Run time**: 0:34:46
+**Walk time**: 0:00:16
+**Elevation**: 4 m
+**Calories**: 354 kcal
+**Heart Rate**: 147 bpm (max: 158)
+**Power**: 248 W (NP: 249 W, 87% of threshold 285 W, P2 Easy) · 3.20 W/kg
+**Meteo**: 11°C, rugiada 6°C, umidità 74%, sereno (stazione Roma Fiumicino, aria all'ombra)
+**Note**: Buon Allenamento. Oggi corsa easy dopo il Tempo di ieri. Obbligato a correre oggi il giorno dopo il Tempo visti i giorni di Natale. Quindi la corsa easy era la più indicata. Siamo comunque nella settimana della ripresa. Ho corso ad un orario più tardi del solito, faceva abbastanza caldo e avevo tuta pesante (no abbigliamento tecnico). Ho corso un giro in Villa e poi verso lungomare. Fc arrivava fino a 155 perché passo più veloce della consegna. Correre così lento non è facile.
+
+#### Lap Details
+
+| Lap | Distance | Time    | Pace    | HR  | Power | Elevation |
+|-----|----------|---------|---------|-----|-------|-----------|
+| 1   | 1.00 km  | 0:07:33 | 7:33/km | 133 | 245 W | 1 m       |
+| 2   | 1.00 km  | 0:07:23 | 7:23/km | 147 | 248 W | 2 m       |
+| 3   | 1.00 km  | 0:07:18 | 7:18/km | 151 | 246 W | 1 m       |
+| 4   | 1.00 km  | 0:07:16 | 7:16/km | 154 | 250 W | 0 m       |
+| 5   | 0.75 km  | 0:05:30 | 7:21/km | 155 | 254 W | 0 m       |
+| 6   | 0.00 km  | 0:00:01 | 8:30/km | 156 | 242 W | 0 m       |
+
+---
 ### 2026-12-22 08:17:31 - S17 Tempo 3000m
 
 **Type**: Run
@@ -52,22 +85,15 @@
 
 ---
 
-## Heart-Rate Zones
-
-- **Metodo**: Karvonen
-- **FC max**: 185 bpm
-- **FC riposo media**: 58.0 bpm
-- **Riserva cardiaca**: 127.0 bpm
-
-| Zona | % HRR | FC |
-| --- | ---: | ---: |
-| Zone 1 | 50-60% | 122-134 bpm |
-| Zone 2 | 60-75% | 134-153 bpm |
-| Zone 3 | 75-85% | 153-166 bpm |
-| Zone 4 | 85-93% | 166-176 bpm |
-| Zone 5 | 93-100% | 176-185 bpm |
-
 ## Coach Review
+
+### 2026-12-23 · S17 Easy Run 35'
+- **Planned:** corsa facile 35' @ 7:35-8:13/km (passo nelle note), FC ≤150, + 5 allunghi a sensazione; il giorno dopo il Tempo
+- **Done:** 4.75 km in 35:01, 7:22/km, FC media 147 (max 158), RPE 2. Per km: 7:33 (133) → 7:23 (147) → 7:18 (151) → 7:16 (154) → 7:21 (155); potenza piatta 245-254 W. Allunghi non fatti (facoltativi il giorno dopo un Tempo)
+- **Context:** sonno 7h24 (score 67), FC a riposo 58 e HRV 44, in fascia; 11°C, sole, ore 10 invece del solito 7:30, tuta pesante (niente tecnico); FC al polso
+- **Athlete:** "buon allenamento"; gambe perfette, nessun indolenzimento dal Tempo; fascia plantare senza sintomi ai primi passi; FC fino a 155 perché il passo era più veloce della consegna; correre così piano non è facile
+- **Verdict:** come previsto. Il recupero dal Tempo c'è (gambe, fascia, FC a riposo e HRV in fascia). Gli ultimi 2.75 km a 151-155 non sono fatica: è il passo (7:16-7:21, 15-20" sopra la consegna), con sole e tuta pesante in più. Stesso schema del 15/12 (7:16, FC 149) e opposto al 18/12 (7:39, FC 145): sotto ~7:35 la FC passa i 150
+- **Next:** domenica 27 sera lungo 7 km @ 7:15-7:40, FC ~148-150, al rientro da Umbertide (gambe imballate dal viaggio → 5-6 km; se non si è a casa, lunedì 28). Vestirsi tecnico e leggero; primi 2 km sopra 7:35
 
 ### 2026-12-22 · S17 Tempo
 - **Planned:** 1 km risc., 3000 m continui @ 6:05-6:25/km (lato lento, 6:15-6:25), 1 km def.
