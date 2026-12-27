@@ -3,6 +3,16 @@
 Una voce per aggiornamento (`## YYYY-MM-DD`), la più recente in alto. Il primo paragrafo è quello
 visibile nella pagina, il resto va in "Tutto il commento". Stesse parole e stessi numeri della chat.
 
+## 2026-12-23
+
+Il 22/12 è il giorno del Tempo ed è anche il più basso degli ultimi scritti il giorno dopo: ~1.085 kcal, carboidrati 98 g su 245, e il Tempo corso a digiuno con il solo caffè. Grassi di nuovo in target (47 g), bene. Il punto non è mangiare di più in generale, ma mettere i carboidrati intorno alle corse: qualcosa prima e una colazione vera dopo.
+
+### Da tenere d'occhio
+- Colazione solo caffè 7 volte a dicembre (4, 5, 10, 16, 18, 19, 22/12), e il 23/12 di nuovo solo 2 caffè prima della corsa: due delle ultime tre corse a digiuno, compreso il Tempo.
+- Proteine sotto target 18 giorni su 19: il 22/12 66 g, 46 dei quali a cena.
+- Settimana di Natale: 2 giorni chiusi, media 1.258 kcal; non rappresentativa, nessun taglio e nessuna compensazione.
+- 17/12 resta non registrato: a sei giorni di distanza la memoria non basta (prova del 22/12), si lascia fuori.
+
 ## 2026-12-22
 
 La prova di diario si chiude con una risposta chiara: scritto in giornata il diario registra ~1.960 kcal (8 giorni), a memoria ~1.200 (5 giorni). La sottostima di prima era quello che la memoria perde, quindi i target restano 1.970 kcal. Il peso però è fermo intorno a 76.5 kg da fine novembre: niente tagli a Natale, si rivede a metà gennaio sulla media delle pesate, e la prima leva saranno i grassi, non i carboidrati delle sedute.

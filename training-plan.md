@@ -121,18 +121,20 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 
 **Esito:** 14.81 km (106% del piano), TSS 129, RPE medio 2.3, 3 corse facili su 3, forza 0 su 2 (seduta A di ven 18 saltata per mancanza di tempo). Martedì 15 a 7:16/km con FC 149, passo scivolato verso il veloce; venerdì 18 a 7:39 con FC 145, consegna rispettata, 152-153 nel finale con 17°C e notti corte; domenica 20 45' a 7:25 con FC 147, decoupling 2.7%, sotto la pioggia con rugiada 15°C, in strada per le pozzanghere del parco. Recupero: notti corte fino al 17 (HRV 39), FC a riposo 60 il 19, poi due notti buone. Nessun dolore.
 
-### Settimana 17 (21-27 dicembre) · Fase B
+### ✅ Settimana 17 (21-27 dicembre) · Fase B
 **Volume totale**: ~17 km
 
 - **Martedì 22 — Tempo**: 1km risc., 3000m continui @ 6:05-6:25/km, 1km def. — 5.00km, ~35min *(lo stesso blocco di S13, alla fascia nuova: si ripete, non cresce. Spostato da lunedì 21 il 20/12, scelta dell'atleta: un giorno di riposo dopo la corsa di domenica. Sul lato lento della fascia, 6:15-6:25; se pesa a metà, 1' di corsetta e si chiude 2x1500)*
 - **Mercoledì 23 — Corsa facile**: 35' @ 7:35-8:13/km, FC ≤150, + 5 allunghi — ~5.3km, 40min *(il giorno dopo il Tempo: rigorosamente facile; allunghi fuori dall'orologio, a sensazione)*
 - **Domenica 27 sera — Lungo**: 7km continui @ 7:15-7:40/km, FC ~148-150 — 7.00km, ~52min *(al rientro da Umbertide: rigorosamente facile; con le gambe imballate dal viaggio si accorcia a 5-6 km. Se domenica non si è ancora a casa, si sposta a lunedì 28)*
 
+**Esito:** 16.77 km (99% del piano), TSS 151, RPE medio 3.0, 3 corse su 3, forza 0 su 2 (A di calibrazione e B ridotta saltate). Martedì 22 Tempo 3000 m a 6:15 · 6:16 · 6:25 (media 6:19), RPE 4, più veloce del 27/11 con meno potenza; FC falsa dalla fascia (portata sopra i pettorali). Mercoledì 23 facile 35' a 7:22 con FC 147, 151-155 dal 3° km con il passo sopra la consegna, sole e tuta pesante. Domenica 27 sera lungo 7 km a 7:28 con FC 155 e decoupling 3.7%, dopo 2h30 di viaggio e i pranzi di Natale, con giubbino e maglia pesante a 12°C. Recupero buono (FC a riposo 55-58, HRV in fascia salvo il 25). Fascia plantare appena percepita dopo il lungo, sparita con lo stretching. Obiettivo di Fregene dichiarato sotto 1h il 23/12.
+
 ### Settimana 18 (28 dicembre - 3 gennaio) · Fase C
 **Volume totale**: ~20 km
 
 - **Martedì 29 — Ripetute**: 1km risc., 3 x 400m @ 5:20-5:40/km (rec. 3') + 3 x 800m @ 5:35-5:55/km (rec. 4'), 1km def. — 5.60km, ~53min *(il livello di S13; i 400 con la fascia R nuova)*
-- **Giovedì 31 — Tempo**: 1km risc., 3500m continui @ 6:05-6:25/km, 1km def. — 5.50km, ~38min ★ *(blocco più lungo di sempre, ~22')*
+- **Giovedì 31 — Tempo**: 1km risc., 3500m continui @ 6:05-6:25/km, 1km def. — 5.50km, ~38min ★ *(blocco più lungo di sempre, ~22'. Dal 22/12: primi 2500 m a 6:15-6:20, gli ultimi 1000 liberi nella fascia se le gambe ci sono; decide il passo, FC al polso solo come controllo. Con il vento forte del 31 previsto sul lungomare, si giudica lo sforzo e non il passo nei tratti controvento)*
 - **Domenica 3 — Lungo**: 8.5km continui @ 7:15-7:40/km, FC ~148-150 — 8.50km, ~63min
 
 ### Settimana 19 (4-10 gennaio) · Fase C

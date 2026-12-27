@@ -2,6 +2,18 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
+## 2026-12-23 — in corso (fino alla colazione) | nessuno score | mercoledì; S17 Easy Run 35' alle 10:06; scritto in giornata
+
+- Colazione: 2 caffè (riferito), senza zucchero (assunto) — trascurabile
+- Note: corsa a digiuno (solo i 2 caffè), alle 10:06; pranzo e cena da aggiungere; Garmin S17 Easy Run 35' 354 kcal (contesto, non sommate al target)
+
+## 2026-12-22 — 1.085 kcal (target 1.970) | P 66 g, C 98 g, G 47 g | score 57/100 | martedì; S17 Tempo 3000m alle 8:17 (a digiuno, solo caffè); riferito il 23/12 (il giorno dopo)
+
+- Colazione: solo caffè (riferito), senza zucchero (assunto) — trascurabile
+- Pranzo: pasta all'arrabbiata (porzione non riferita: ~100 g di pasta secca, ~100 g di pomodoro, ~10 g d'olio, assunti; formaggio non riferito, considerato assente) + 1 uovo strapazzato (riferito "uovo"; ~4 g d'olio o burro, assunti) — ~580 kcal (P 20 g, C 76 g, G 21 g)
+- Cena: petto di pollo (~150 g crudo, ~5 g d'olio, assunti) + piselli (~100 g cotti, un filo d'olio ~5 g, assunti) + una manciata di pistacchi (~30 g, come il 19/12); pane non riferito (considerato assente) — ~505 kcal (P 46 g, C 22 g, G 26 g)
+- Note: range del giorno ~950-1.400 kcal (porzione della pasta, olio, pane a cena); spuntini non riferiti (considerati assenti); piselli a cena, pomodoro nel sugo, nessuna frutta, nessun alcol riferito, idratazione non misurata; Tempo a digiuno e giornata molto bassa per un giorno di qualità (carboidrati 98 g su 245); Garmin S17 Tempo 3000m 376 kcal (contesto, non sommate al target). Subscore: calorie 55, proteine 56, carboidrati 40, grassi 81
+
 ## 2026-12-21 — 1.430 kcal (target 1.970) | P 74 g, C 171 g, G 47 g | score 72/100 | lunedì; riposo (Tempo spostato a mar 22); riferito il 22/12 (il giorno dopo)
 
 - Colazione: toast di pan bauletto (2 fette, 50 g) con miele (~20 g, assunto) + yogurt greco Conad Piacersi alla vaniglia (vasetto ~150 g, come il 20/12) — ~310 kcal (P 17 g, C 56 g, G 3 g)

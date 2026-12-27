@@ -3,21 +3,59 @@
 ## Week Summary
 
 ### Overall Totals
-- **Total Activities**: 2
-- **Total Distance**: 9.76 km
-- **Total Time**: 1:09:09
-- **Total Elevation**: 7 m
-- **Total Calories**: 730 kcal (2/2 activities with data)
-- **Total TSS**: 90 (2/2 activities with a valid NGP/IF)
-- **Average RPE**: 3.0/10 (2/2 activities rated)
-- **Total sRPE**: 207 (RPE x minutes, rated activities only)
+- **Total Activities**: 3
+- **Total Distance**: 16.77 km
+- **Total Time**: 2:01:30
+- **Total Elevation**: 9 m
+- **Total Calories**: 1247 kcal (3/3 activities with data)
+- **Total TSS**: 151 (3/3 activities with a valid NGP/IF)
+- **Average RPE**: 3.0/10 (3/3 activities rated)
+- **Total sRPE**: 364 (RPE x minutes, rated activities only)
 
 ### Running Totals
-- **Total Run Time**: 1:08:52
-- **Total Walk Time**: 0:00:24
+- **Total Run Time**: 2:00:56
+- **Total Walk Time**: 0:00:44
 
 ## Activities
 
+### 2026-12-27 16:54:41 - S17 Long Run 7km
+
+**Type**: Run
+**Distance**: 7.01 km
+**Duration**: 0:52:21
+**Pace**: 7:28/km
+**NGP medio**: 7:28/km
+**IF**: 0.83
+**TSS**: 61
+**RPE**: 3/10
+**sRPE**: 157
+**Sensazione**: Debole (25/100)
+**Decoupling**: 3.7%
+**ES**: 10.0 (Base)
+**Economia**: EF 0.872 m/battito · M 0.929 · RES 81.0 · RE 0.709 (252 W)
+**Run time**: 0:52:04
+**Walk time**: 0:00:20
+**Elevation**: 2 m
+**Calories**: 517 kcal
+**Heart Rate**: 155 bpm (max: 165)
+**Power**: 244 W (NP: 244 W, 86% of threshold 285 W, P2 Easy) · 3.15 W/kg
+**Meteo**: 12°C, rugiada 8°C, umidità 80% (stazione Roma Fiumicino, aria all'ombra)
+**Note**: Buon Allenamento. Oggi di ritorno da Umbertide con viaggio di 2:30. Poi corsa fatta alle 5 di pomeriggio, vestito con pantalone aderente lungo, maglia pesante, giubbino impermeabile, cappello e guanti alla fine faceva anche un po' caldo. Ultimamente date le temperature mi vesto così soprattutto per i lenti. L'Allenamento è stato buono ma mi sentivo pesante forse per le abbondanti mangiate natalizie. Battito più alto di circa 10 battiti.
+
+#### Lap Details
+
+| Lap | Distance | Time    | Pace    | HR  | Power | Elevation |
+|-----|----------|---------|---------|-----|-------|-----------|
+| 1   | 1.00 km  | 0:07:32 | 7:32/km | 141 | 243 W | 1 m       |
+| 2   | 1.00 km  | 0:07:12 | 7:13/km | 152 | 255 W | 0 m       |
+| 3   | 1.00 km  | 0:07:24 | 7:24/km | 157 | 247 W | 0 m       |
+| 4   | 1.00 km  | 0:07:33 | 7:33/km | 157 | 240 W | 0 m       |
+| 5   | 1.00 km  | 0:07:39 | 7:40/km | 158 | 233 W | 0 m       |
+| 6   | 1.00 km  | 0:07:27 | 7:27/km | 160 | 241 W | 0 m       |
+| 7   | 1.00 km  | 0:07:29 | 7:28/km | 162 | 246 W | 1 m       |
+| 8   | 0.01 km  | 0:00:05 | 8:23/km | 164 | 222 W | 0 m       |
+
+---
 ### 2026-12-23 10:06:29 - S17 Easy Run 35'
 
 **Type**: Run
@@ -87,6 +125,22 @@
 
 ## Coach Review
 
+### Week review · 2026-12-27
+- **Planned vs done:** S17 (ripresa, Natale), 3 corse su 3: Tempo 3000 m mar 22, facile 35' mer 23, lungo 7 km dom 27 sera; 16.77 km su ~17 (99%). Forza 0 su 2 (A di calibrazione mar 22 e B ridotta mer 23 saltate), la terza seduta di forza di fila saltata dopo la A di S16
+- **Load and recovery:** TSS 151 (S16: 129), RPE medio 3.0, sRPE 364 (S16: 265); la seduta più dura il Tempo (RPE 4). FC a riposo 55-58, sempre in fascia o sotto (55 il 27); HRV 43-51, 43 il 25 appena sotto la fascia (44-49), il resto in fascia; sonno 5h30 il 22, poi 6h42-8h22 (score 67-82). Nessun segnale di prontezza fuori norma nei giorni di corsa
+- **Athlete:** Tempo "più comodo della corsa lenta", con la fascia cardio che dava numeri falsi (portata sopra i pettorali); facile del 23 senza indolenzimento; lungo pesante dopo viaggio e pranzi di Natale. Fascia plantare appena percepita dopo il lungo, sparita con lo stretching. Forza saltata
+- **Verdict:** come previsto per la corsa: la ripresa ha fatto il suo lavoro e il blocco dei 3000 m è consolidato (6:19 medio, RPE 4). Due fili: (1) nei facili e nei lunghi la FC passa i 150 a 7:20-7:30, con caldo o vestiti pesanti (il 27 giubbino e maglia pesante a 12°C): prima di leggerlo come forma va tolto il vestiario; (2) la forza non entra nella settimana da tre sedute, la leva 4 del piano stagionale è ferma. Obiettivo di Fregene dichiarato sotto 1h (23/12), al ritmo del test dei 7'
+- **Adapt:** nessuno sulla corsa. Forza di S18 ripianificata dallo strength coach (calibrazione da rifare); lun 28 eccezione concordata: solo parte alta e core, niente gambe, nelle 24 h prima delle Ripetute
+- **Next week:** S18 Capodanno: mar 29 Ripetute 3x400 + 3x800, gio 31 Tempo 3500 m ★, dom 3 lungo 8.5 km. Focus: il Tempo più lungo di sempre a 6:15-6:20 per 2500 m, poi libero; nei facili vestirsi leggeri. Meteo: mar 29 6°C sereno; gio 31 vento 20-25 km/h con raffiche sul lungomare; dom 3 temporali previsti (lungo eventualmente sab 2). S18 su Garmin il 27/12 (3 corse e 3 sedute di forza)
+
+### 2026-12-27 · S17 Long Run 7km
+- **Planned:** lungo 7 km continui @ 7:15-7:40/km, FC ~148-150 (tetto 155), senza avvisi; al rientro da Umbertide, rigorosamente facile
+- **Done:** 7.01 km in 52:21, 7:28/km, FC media 155 (max 165), RPE 3, sensazione "debole". Per km: 7:32 (141) → 7:13 (152) → 7:24 (157) → 7:33 (157) → 7:40 (158) → 7:27 (160) → 7:28 (162); potenza 233-255 W, piatta. Decoupling 3.7% (20/12: 2.7%; P1: 0.7-2.3%), EF 0.872 (prima ~0.92), ES 10.0
+- **Context:** recupero il migliore della settimana: sonno 8h22 (score 82), FC a riposo 55 (sotto la fascia 56-58), HRV 46 in fascia. Ore 17 dopo 2h30 di viaggio, dopo i pranzi di Natale; 12°C, rugiada 8°C; vestito pesante: pantalone lungo, maglia pesante, giubbino impermeabile, cappello e guanti ("alla fine faceva anche un po' caldo"); FC al polso
+- **Athlete:** "buon allenamento", ma pesante (mangiate natalizie), battito ~10 più alto. Gambe bene; fascia plantare appena percepita dopo la corsa, sparita subito con lo stretching
+- **Verdict:** un po' sopra le attese sulla FC, non per la forma. Passo nella fascia, potenza piatta, recupero ottimo: la FC che sale di continuo con un passo fermo è calore, non fatica. Il giubbino impermeabile con maglia pesante a 12°C è come correre a 20°C e oltre (la regola del profilo: vestirsi per 10°C in più), con il viaggio e i pasti di Natale sopra. Da tenere d'occhio, ma non è un segnale da Adapt: il facile sopra 150 a 7:20-7:30 si ripete dal 15/12, quasi sempre con caldo o vestiti pesanti. Fascia plantare: verde, primi passi di domani da controllare
+- **Next:** mar 29 Ripetute 3x400 + 3x800 al parco, fascia cardio sotto i pettorali, ANT+, gel. Nei facili e nei lunghi: maglia tecnica a maniche lunghe, niente giubbino sopra i 10°C se non piove
+
 ### 2026-12-23 · S17 Easy Run 35'
 - **Planned:** corsa facile 35' @ 7:35-8:13/km (passo nelle note), FC ≤150, + 5 allunghi a sensazione; il giorno dopo il Tempo
 - **Done:** 4.75 km in 35:01, 7:22/km, FC media 147 (max 158), RPE 2. Per km: 7:33 (133) → 7:23 (147) → 7:18 (151) → 7:16 (154) → 7:21 (155); potenza piatta 245-254 W. Allunghi non fatti (facoltativi il giorno dopo un Tempo)
@@ -102,3 +156,18 @@
 - **Athlete:** "buon allenamento", fatica crescente ma controllabile, avrebbe fatto più di 3 km; il Tempo gli è più comodo della corsa lenta. Nel terzo km la fatica cominciava a farsi sentire, ma ha rallentato perché credeva vera la FC alta (tetto ~168): con la FC giusta non avrebbe calato. Batteria cambiata ed elettrodi bagnati già prima della 10K. Nessun dolore
 - **Verdict:** come previsto, con un margine in più: il blocco dei 3000 m è consolidato. Il calo dell'ultimo km (~10") nasce dalla FC falsa, non da un cedimento: non conta come calo per il criterio di regolarità
 - **Next:** mer 23 corsa facile 35' + allunghi, come da piano. Giovedì 31 Tempo 3500 m ★: primi 2500 m a 6:15-6:20 (il passo dei km buoni di oggi; il blocco più lungo di sempre: la novità è la distanza, non il passo), poi gli ultimi 1000 m liberi nella fascia se le gambe ci sono; decide il passo, la FC solo come controllo, e un salto di 10+ battiti senza cambio di sforzo si ignora. Fascia da verificare (elastico/sensore) prima delle ripetute
+
+## Heart-Rate Zones
+
+- **Metodo**: Karvonen
+- **FC max**: 185 bpm
+- **FC riposo media**: 57.1 bpm
+- **Riserva cardiaca**: 127.9 bpm
+
+| Zona | % HRR | FC |
+| --- | ---: | ---: |
+| Zone 1 | 50-60% | 121-134 bpm |
+| Zone 2 | 60-75% | 134-153 bpm |
+| Zone 3 | 75-85% | 153-166 bpm |
+| Zone 4 | 85-93% | 166-176 bpm |
+| Zone 5 | 93-100% | 176-185 bpm |

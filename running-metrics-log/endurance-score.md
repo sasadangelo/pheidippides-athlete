@@ -39,3 +39,4 @@ Le distanze indicative valgono a ritmo facile (circa 1.5-2 punti di ES per km): 
 | 2026-11-22 | S12 Long run 7.5km | 7.50 km  | 7:12/km | 148 bpm  | 100%    | 0    | 1.00 | 1.5%       | 1.00  | 7                      | 1.00 | 11.7 | 11.7 | Base        |
 | 2026-11-29 | S13 Long run 8.5km | 8.51 km  | 6:56/km | 150 bpm  | 100%    | 0    | 1.00 | 1.1%       | 1.00  | 7                      | 1.00 | 13.6 | 13.6 | Base solida |
 | 2026-12-20 | S16 Easy Run 40'   | 6.10 km  | 7:24/km | 147 bpm  | 100%    | 0    | 1.00 | 2.7%       | 1.00  | 21                     | 0.90 | 9.3  | 8.4  | Base        |
+| 2026-12-27 | S17 Long Run 7km   | 7.01 km  | 7:28/km | 155 bpm  | 100%    | 0    | 0.99 | 3.7%       | 1.00  | 7                      | 1.00 | 10.1 | 10.0 | Base        |

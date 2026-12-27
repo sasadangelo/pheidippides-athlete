@@ -25,7 +25,7 @@ aggiornato: 2026-12-23 · creato con l'onboarding (`pheidippides/skills/running-
 |---|---|---|---|---|
 | Brooks Glycerin 23 | tutto, gare comprese | 2026-06-02 | 296 di corsa, 72 corse (2026-12-08) | 800 |
 - Ritirate: Glycerin 20 (992 km), 18 (1366), 14 (1787). Scarpa assegnata a mano a ogni corsa
-- Luoghi: ripetute al Parco Villa Guglielmi; Tempo e lungo con riscaldamento al parco, poi Lungomare della Salute; forza della domenica al parco
+- Luoghi: al parco ci va in macchina e la mobilità la fa lì, prima di partire (in casa non riesce, 2026-12-27); ripetute al Parco Villa Guglielmi; Tempo e lungo con riscaldamento al parco, poi Lungomare della Salute; forza della domenica al parco
 
 ## Storia di corsa (dettagli in history/)
 - Corre da ottobre 2014; 866 attività, 5290 km (2016-2026)
@@ -78,6 +78,7 @@ aggiornato: 2026-12-23 · creato con l'onboarding (`pheidippides/skills/running-
 - Spunti: facili con "passi corti, rilassato, non pensare a correre"; con la pioggia vestirsi come se ci fossero 10 °C in più
 
 ## Registro decisioni (ultime ~8)
+- 2026-12-27: S17 chiusa (3/3, 16.8 km). Forza saltata tre volte di fila per il tempo: in S18 prova di formato in due blocchi da ~15' (lun 28 parte alta e core, eccezione alle 24 h prima delle Ripetute perché niente gambe; gio 31 gambe dopo il Tempo; dom 3 la B); si decide alla review di S18. Abbigliamento: regola dei 10°C in più anche nei lenti, giubbino solo per riscaldamento, pioggia o vento (il lungo del 27 a 12°C con giubbino e maglia pesante: FC +5-10)
 - 2026-12-23: CorriFregene, l'obiettivo dichiarato diventa il sotto 1h (prima "il più vicino possibile a 1h"). Il ritmo gara resta quello del test dei 7' del 9/2 (+5%): se il test dice 6:08-6:10, si corre quel ritmo, senza partire a 6:00 (scelta dell'atleta: salute prima, niente fretta); il sotto 1h passa a Tor Vergata. Ritmi di allenamento invariati (si spostano solo con test o gara). Probabilità ~35-40%
 - 2026-12-20: S17, Tempo 3000 m spostato da lun 21 a mar 22 (un giorno di riposo dopo la corsa della domenica); mer 23 facile il giorno dopo. Niente ripetute in S17: una sola qualità per Natale, va al Tempo (chiave per Fregene, ponte verso i 3500 m del 31/12); tornano mar 29
 - 2026-12-12: zone FC su Garmin come nel repository: FC di riserva (Karvonen), FC max 185, FC a riposo ~56, soglie personali 50/60/75/85/93 (ricavate da Pizzolato); sulla FCR coincidono con Daniels (E ≤151 ≈ facile ≤150, 85% = 166 ≈ soglia misurata 165). Sopra 150-153 la corsa non è più facile
@@ -85,4 +86,3 @@ aggiornato: 2026-12-23 · creato con l'onboarding (`pheidippides/skills/running-
 - 2026-12-07: lunghi del P2 rivisti: fino a 10 km non sono una ★ (Best Woman); oltre i 10 passi di 500 m (tempo in piedi, fascia plantare). S19 9, S20 10, S21 8, S22 10.5 ★, S23 10.5, S26 11 ★, S27 10; picchi ~25 km
 - 2026-12-07: torna il test dei 7' del 2017 (Pizzolato): prova generale mar 19/1 (S21, al posto delle ripetute), test vero mar 9/2 (S24, al posto dei 4x400); ritmo gara = passo del test + 5%; strategia km 1-2 a +10", km 3-8 a ritmo gara (controllo FC al km 5), km 9-10 a caccia; i cruise di S23 fanno da controllo; shakeout del giovedì invariato
 - 2026-12-06: ritmi P2 da VDOT 31 e soglia 6:13 (Best Woman): Tempo continuo 6:05-6:25, cruise 5:55-6:15, I invariato 5:35-5:55, R allineate a Daniels con una fascia unica 5:20-5:40 per 200 e 400 (prima i 200 a 5:10-5:30), facile e lungo invariati, FC di soglia 165
-- 2026-12-06: dopo la Best Woman (VDOT 30.9): CorriFregene 14/2 gara obiettivo (il più vicino possibile a 1h; bersaglio dai cruise intervals di fine gennaio, nessun test a parte); Acea 5K sotto 30' con margine; Corsa di Miguel saltata (in gara si fa trascinare)

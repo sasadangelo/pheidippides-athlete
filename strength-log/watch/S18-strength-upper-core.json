@@ -1,0 +1,132 @@
+{
+  "workouts": [
+    {
+      "date": "2026-12-28",
+      "name": "S18 Strength Upper Core",
+      "sport": "strength",
+      "description": "Upper body and core only, the day before the Intervals: NO legs (no calf raise, no glute bridge, no squats, no jumps, nothing on the forefoot). Morning or by early afternoon, ~15-20'. 2 sets: first session in 17 days, stop at a clean 10 and count reps in reserve. Row: pick the dumbbell weight that gives 10 clean with 2-3 in reserve and write it down. Rest 75s between sets. Sharp pain or pain growing during a set: stop that exercise. No stretching needed today; balance on one leg 30s per side as every day.",
+      "steps": [
+        {
+          "type": "interval",
+          "exercise": "PUSH_UP/PUSH_UP",
+          "reps": 10,
+          "note": "Push-ups 1/2, floor, 8-12, stop at a clean 10, count reps in reserve"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "PUSH_UP/PUSH_UP",
+          "reps": 10,
+          "note": "Push-ups 2/2, floor, 8-12, stop at a clean 10, count reps in reserve"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "ROW/SINGLE_ARM_NEUTRAL_GRIP_DUMBBELL_ROW",
+          "reps": 10,
+          "note": "Row right 1/2, hand and knee same side on chair, back flat, elbow to hip, 8-12"
+        },
+        {
+          "type": "interval",
+          "exercise": "ROW/SINGLE_ARM_NEUTRAL_GRIP_DUMBBELL_ROW",
+          "reps": 10,
+          "note": "Row left 1/2, hand and knee same side on chair, back flat, elbow to hip, 8-12"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "ROW/SINGLE_ARM_NEUTRAL_GRIP_DUMBBELL_ROW",
+          "reps": 10,
+          "note": "Row right 2/2, hand and knee same side on chair, back flat, elbow to hip, 8-12"
+        },
+        {
+          "type": "interval",
+          "exercise": "ROW/SINGLE_ARM_NEUTRAL_GRIP_DUMBBELL_ROW",
+          "reps": 10,
+          "note": "Row left 2/2, hand and knee same side on chair, back flat, elbow to hip, 8-12"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "PLANK/SIDE_PLANK",
+          "time_s": 40,
+          "note": "Side plank right 1/3"
+        },
+        {
+          "type": "rest",
+          "time_s": 15,
+          "note": "Switch side"
+        },
+        {
+          "type": "interval",
+          "exercise": "PLANK/SIDE_PLANK",
+          "time_s": 40,
+          "note": "Side plank left 1/2"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "PLANK/SIDE_PLANK",
+          "time_s": 40,
+          "note": "Side plank right 2/3"
+        },
+        {
+          "type": "rest",
+          "time_s": 15,
+          "note": "Switch side"
+        },
+        {
+          "type": "interval",
+          "exercise": "PLANK/SIDE_PLANK",
+          "time_s": 40,
+          "note": "Side plank left 2/2"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "PLANK/SIDE_PLANK",
+          "time_s": 40,
+          "note": "Side plank right 3/3 (extra, weak side)"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "HIP_STABILITY/DEAD_BUG",
+          "reps": 16,
+          "note": "Dead bug 1/2, 8 per side, slow, low back on the mat"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "HIP_STABILITY/DEAD_BUG",
+          "reps": 16,
+          "note": "Dead bug 2/2, 8 per side, slow, low back on the mat"
+        }
+      ]
+    }
+  ]
+}
