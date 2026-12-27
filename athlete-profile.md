@@ -75,6 +75,7 @@ aggiornato: 2026-12-23 · creato con l'onboarding (`pheidippides/skills/running-
 - Orologio: finestre di passo ≥ 20 s/km, segue gli avvisi di fuori range; nelle corse facili niente avvisi di passo, il ritmo va nelle note (decide la FC ≤150) (2026-12-12); nei lunghi nessun avviso, né di passo né di FC, passo e FC solo nella descrizione (2026-12-18)
 - Dati gara: orologio (distanza GPS, tempo di corsa); strategia entro il lavoro testato
 - Nomi attività "SXX <tipo>" in inglese, unici nella settimana (con durata o distanza se due sedute hanno lo stesso tipo, es. "S16 Easy Run 30'"); chat in italiano
+- Ordine del giorno ripetute: mobilità → andature → km di riscaldamento → ripetute senza fermarsi (si trova meglio così, 2026-12-27); niente minuti in più (la seduta sta già a ~55'): col freddo, andature col giubbino, dalle più dolci (carioca, calciata) alle più reattive (skip A, skip B, doppio skip), primo passaggio di ognuna a metà intensità
 - Spunti: facili con "passi corti, rilassato, non pensare a correre"; con la pioggia vestirsi come se ci fossero 10 °C in più
 
 ## Registro decisioni (ultime ~8)
