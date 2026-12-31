@@ -5,9 +5,9 @@ Valore del mese e, tra parentesi, indice con **100 = primo mese con dati** (per 
 | Qualita              | Metrica | Settembre 2026 | Ottobre 2026  | Novembre 2026 | Dicembre 2026 (in corso) |
 | -------------------- | ------- | -------------- | ------------- | ------------- | ------------------------ |
 | Resistenza aerobica  | ES      | 7.0 (100)      | 10.0 (143)    | 13.6 (194)    | 10.0 (143)               |
-| Capacita aerobica    | CS      | n/d            | n/d           | 29.7 (100)    | 96.9 (326)               |
-| Potenza aerobica     | Soglia  | 6:22/km (100)  | 6:16/km (102) | 6:19/km (101) | 6:10/km (104)            |
-| VO2max               | VO2max  | 40.1 (100)     | 40.8 (102)    | 41.1 (102)    | 39.7 (99)                |
+| Capacita aerobica    | CS      | n/d            | n/d           | 35.3 (100)    | 97.3 (276)               |
+| Potenza aerobica     | Soglia  | 6:22/km (100)  | 6:16/km (102) | 6:19/km (101) | 6:13/km (103)            |
+| VO2max               | VO2max  | 40.1 (100)     | 40.8 (102)    | 41.1 (102)    | 39.9 (100)               |
 | Economia (cuore)     | EF      | 0.915 (100)    | 0.912 (100)   | 0.923 (101)   | 0.897 (98)               |
 | Economia (meccanica) | M       | 0.918 (100)    | 0.924 (101)   | 0.928 (101)   | 0.925 (101)              |
 | Economia (totale)    | RES     | 84.0 (100)     | 85.2 (101)    | 85.6 (102)    | 83.0 (99)                |

@@ -218,4 +218,5 @@ Nel piano dello strength coach: [strength-log/strength-plan.md](strength-log/str
 ## Note
 
 - **Feste:** S17 lun 21 · mer 23 · dom 27 sera (24-27 a Umbertide); S18 mar 29 · gio 31 · dom 3 (25-26/12 e 1/1 festivi; il 6/1 non tocca sedute).
+- **Ferie fino al 7 gennaio** (riferito il 31/12): da S19 in poi il tempo torna stretto, corsa e forza vanno dosate. Nella review di S18 si decide il formato della forza e se anticipare la A di ven 8 a mar 5, ancora in ferie.
 - **Regole che valgono sempre** (piano stagionale): i 5 segnali del mattino di ogni seduta (FC a riposo, HRV, sonno, fascia ai primi passi, sensazioni) decidono se la seduta resta com'è, si alleggerisce o diventa una corsa facile; un solo "più lungo di sempre" a settimana (★); il passo si alza solo dopo una gara (Fregene).
